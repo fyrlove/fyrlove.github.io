@@ -1,0 +1,9 @@
+TensorFlow Lite 2.14.0 (Google / The TensorFlow Authors)
+https://github.com/tensorflow/tensorflow/tree/v2.14.0
+
+MediaPipe Selfie Segmenter float16 v1 (Google / MediaPipe)
+https://ai.google.dev/edge/mediapipe/solutions/vision/image_segmenter
+https://storage.googleapis.com/mediapipe-models/image_segmenter/selfie_segmenter/float16/1/selfie_segmenter.tflite
+Modified for YidongToolbox: converted Convolution2DTransposeBias to the built-in
+TRANSPOSE_CONV with bias, removed unused metadata and labels. Weights unchanged.
+See Apache-2.0.txt for the Apache License, Version 2.0.
